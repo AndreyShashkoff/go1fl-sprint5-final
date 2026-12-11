@@ -16,9 +16,9 @@ const (
 )
 
 type Training struct {
-	Steps int
+	Steps        int
 	TrainingType string
-	Duration time.Duration
+	Duration     time.Duration
 	personaldata.Personal
 }
 
@@ -57,7 +57,7 @@ func (t Training) ActionInfo() (string, error) {
 
 	var (
 		spentCalories float64
-		err error
+		err           error
 	)
 
 	switch t.TrainingType {

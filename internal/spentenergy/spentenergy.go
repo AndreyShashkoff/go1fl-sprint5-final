@@ -14,9 +14,9 @@ const (
 )
 
 var (
-	ErrInvalidSteps = errors.New("количество шагов должно быть положительным")
-	ErrInvalidWeight = errors.New("вес должен быть положительным")
-	ErrInvalidHeight = errors.New("рост должен быть положительным")
+	ErrInvalidSteps    = errors.New("количество шагов должно быть положительным")
+	ErrInvalidWeight   = errors.New("вес должен быть положительным")
+	ErrInvalidHeight   = errors.New("рост должен быть положительным")
 	ErrInvalidDuration = errors.New("продолжительность должна быть положительной")
 )
 
